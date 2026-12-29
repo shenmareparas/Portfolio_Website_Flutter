@@ -1,47 +1,32 @@
-# Portfolio Website
+<h1 align="center">Portfolio Website</h1>
 
-A portfolio website build by using flutter.
+A responsive Flutter web portfolio with an introduction, background, skills and contact sections, plus a custom cursor and hover effects.
 
 ## Preview
 
-<table>
-  <tr>
-    <td><img alt='Image 1' src="screenshots/portfolio_intro.png"/></td>
-  </tr>
-  <tr>
-    <td><img alt='Image 2' src="screenshots/portfolio_about.png"/></td>
-  <tr>
-    <td><img alt='Image 3' src="screenshots/portfolio_skills.png"/></td>
-  </tr>
-  <tr>
-    <td><img alt='Image 4' src="screenshots/portfolio_hire.png"/></td>
-  </tr>
-</table>
+| Introduction | About |
+| --- | --- |
+| [![Intro](screenshots/portfolio_intro.png)](screenshots/portfolio_intro.png) | [![About](screenshots/portfolio_about.png)](screenshots/portfolio_about.png) |
+| **Skills** | **Contact** |
+| [![Skills](screenshots/portfolio_skills.png)](screenshots/portfolio_skills.png) | [![Contact](screenshots/portfolio_hire.png)](screenshots/portfolio_hire.png) |
 
-## Technologies Used
-- Flutter
-- Dart
+## Run locally
 
-## Installation
-To run the "Portfolio_Website" project locally, follow these steps:
-1. Ensure that you have Flutter installed on your machine. If not, refer to the official Flutter documentation for installation instructions.
-2. Clone the repository to your local machine.
+Use Flutter with Dart 3.0.1 or later in the 3.x series and Chrome.
 
-```bash
-https://github.com/shenmareparas/Portfolio_Website.git
-```
-3. Install the dependencies for the app.
-```bash
+```sh
+git clone https://github.com/shenmareparas/Portfolio_Website_Flutter.git
+cd Portfolio_Website_Flutter
 flutter pub get
+flutter run -d chrome
 ```
-4. Start the app.
-```bash
-flutter run
-```
-5. Open the Portfolio_Website website on your browser.
 
-## Contact
-If you have any questions, suggestions, or feedback, please feel free to contact me at shenmareparas@gmail.com or create an issue in the repository. I'd love to hear from you!
+## Customize the site
 
-## Enjoy viewing my Portfolio Site
-I hope you find it helpful and innovative.
+- Start with [the text constants](lib/constants/strings.dart) and [asset paths](lib/constants/assets.dart). Review the [contact section](lib/ui/pages/hire.dart) before publishing.
+- Change typography in [text styles](lib/constants/text_styles.dart) and section order in [the home page](lib/ui/home.dart).
+- Resize the browser to check [responsive layouts](lib/widgets/responsive_widget.dart). On desktop, test the [custom cursor](lib/utils/hover/custom_cursor_widget.dart) over links.
+
+Run `flutter build web` to generate a release in `build/web/`. Publish that directory to a static host.
+
+[Contact Paras Shenmare](mailto:shenmareparas@gmail.com)
