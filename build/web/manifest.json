@@ -3,8 +3,8 @@
     "short_name": "Paras",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#202329",
-    "theme_color": "#202329",
+    "background_color": "#1a1a1a",
+    "theme_color": "#1a1a1a",
     "description": "Paras Shenmare • Software Developer",
     "prefer_related_applications": false,
     "icons": [

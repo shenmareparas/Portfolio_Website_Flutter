@@ -2,7 +2,7 @@
 
 [Live site](https://flutter.shenmareparas.tech) · [Main portfolio](https://shenmareparas.tech)
 
-The responsive portfolio reads a snapshot of the main portfolio from
+The original scrolling portfolio reads a snapshot of the main portfolio from
 [content.json](assets/portfolio/content.json). Project banners and the portrait
 are bundled locally. Project detail pages and the résumé link to the main site.
 
