@@ -82,7 +82,7 @@ class Strings {
 
   // menu items:----------------------------------------------------------------
   static const String menuInstagram = 'INSTAGRAM';
-  static const String menuTwitter = "X";
+  static const String menuTwitter = "X (Twitter)";
   static const String menuLinkedin = 'LINKEDIN';
   static const String menuGithub = 'GITHUB';
   static const String menuMail = 'MAIL';

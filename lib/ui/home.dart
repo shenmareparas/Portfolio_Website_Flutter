@@ -109,17 +109,86 @@ class HomePageState extends State<HomePage> {
     child: Column(children: _sections(context)),
   );
 
-  Widget _buildSmallScreen(BuildContext context) => Column(
-    children: [
-      ..._sections(context),
-      _buildSocialButtons(
-        axis: Axis.horizontal,
-        quarterTurns: 4,
-        alignment: Alignment.center,
+  Widget _buildSmallScreen(BuildContext context) =>
+      Column(children: [..._sections(context), _mobileFooter(context)]);
+
+  Widget _mobileFooter(BuildContext context) {
+    const links = [
+      ('GitHub', Strings.menuGithubLink),
+      ('LinkedIn', Strings.menuLinkedinLink),
+      ('Instagram', Strings.menuInstagramLink),
+      (Strings.menuTwitter, Strings.menuTwitterLink),
+      ('WhatsApp', Strings.menuWhatsappLink),
+      ('Telegram', Strings.menuTelegramLink),
+      ('Google Play', Strings.menuGooglePlayLink),
+      ('Portfolio', 'https://shenmareparas.tech'),
+    ];
+    final width = MediaQuery.sizeOf(context).width;
+    final compact = width < 360;
+    final columns = MediaQuery.textScalerOf(context).scale(15) > width / 18
+        ? 1
+        : 2;
+    return SafeArea(
+      top: false,
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(width * .08, 0, width * .08, 42),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text.rich(
+              TextSpan(
+                text: 'Connect',
+                style: TextStyles.subHeading.copyWith(fontSize: 32),
+                children: const [
+                  TextSpan(
+                    text: ':',
+                    style: TextStyle(color: Color(0xffff5353)),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 18),
+            for (int i = 0; i < links.length; i += columns)
+              DecoratedBox(
+                decoration: const BoxDecoration(
+                  border: Border(top: BorderSide(color: Colors.white12)),
+                ),
+                child: Row(
+                  children: [
+                    for (int j = 0; j < columns; j++) ...[
+                      if (j > 0) SizedBox(width: compact ? 14 : 24),
+                      Expanded(
+                        child: TextButton(
+                          style: TextButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(vertical: 17),
+                            foregroundColor: const Color(0xffb2ebf2),
+                          ),
+                          onPressed: () => launchUrlString(links[i + j].$2),
+                          child: Row(
+                            children: [
+                              Expanded(
+                                child: Text(
+                                  links[i + j].$1,
+                                  style: TextStyles.menuItem.copyWith(
+                                    fontSize: compact ? 14 : 15,
+                                    letterSpacing: .45,
+                                  ),
+                                ),
+                              ),
+                              const Icon(Icons.north_east, size: 16),
+                            ],
+                          ),
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+          ],
+        ),
       ),
-      const SizedBox(height: 48),
-    ],
-  );
+    );
+  }
 
   Widget _buildSocialButtons({
     int quarterTurns = 3,
