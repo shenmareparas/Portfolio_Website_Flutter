@@ -19,7 +19,10 @@ class HomePage extends StatefulWidget {
 }
 
 class HomePageState extends State<HomePage> {
-  bool isSmallScreen = false;
+  bool _mobile(BuildContext context) {
+    final size = MediaQuery.sizeOf(context);
+    return size.width <= 767 || (size.height <= 500 && size.width <= 960);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -32,12 +35,10 @@ class HomePageState extends State<HomePage> {
             return Stack(
               children: <Widget>[
                 _buildBody(context, constraints),
-                _buildMadeWith(
-                  alignment: ResponsiveWidget.isSmallScreen(context)
-                      ? Alignment.topRight
-                      : Alignment.bottomLeft,
-                ),
-                isSmallScreen ? const SizedBox.shrink() : _buildSocialButtons(),
+                if (!_mobile(context)) ...[
+                  _buildMadeWith(),
+                  _buildSocialButtons(),
+                ],
               ],
             );
           },
@@ -56,38 +57,11 @@ class HomePageState extends State<HomePage> {
               minWidth: constraints.maxWidth,
               minHeight: constraints.maxHeight,
             ),
-            child: ResponsiveWidget(
-              largeScreen: _buildLargeScreen(context),
-              mediumScreen: _buildMediumScreen(context),
-              smallScreen: _buildSmallScreen(context),
-              onSmallScreen: () {
-                if (!isSmallScreen) {
-                  Future.delayed(Duration.zero, () {
-                    setState(() {
-                      isSmallScreen = true;
-                    });
-                  });
-                }
-              },
-              onMediumScreen: () {
-                if (isSmallScreen) {
-                  Future.delayed(Duration.zero, () {
-                    setState(() {
-                      isSmallScreen = false;
-                    });
-                  });
-                }
-              },
-              onLargeScreen: () {
-                if (isSmallScreen) {
-                  Future.delayed(Duration.zero, () {
-                    setState(() {
-                      isSmallScreen = false;
-                    });
-                  });
-                }
-              },
-            ),
+            child: _mobile(context)
+                ? _buildSmallScreen(context)
+                : ResponsiveWidget.isLargeScreen(context)
+                ? _buildLargeScreen(context)
+                : _buildMediumScreen(context),
           ),
         ],
       ),
