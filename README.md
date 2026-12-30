@@ -1,27 +1,49 @@
 # Paras Shenmare · Flutter portfolio
 
-[Live site](https://flutter.shenmareparas.tech) · [Main portfolio](https://shenmareparas.tech)
+[Live demo](https://flutter.shenmareparas.tech/) · [Main portfolio](https://shenmareparas.tech/) · [MIT license](LICENSE)
 
-The original scrolling portfolio reads a snapshot of the main portfolio from
-[content.json](assets/portfolio/content.json). Project banners and the portrait
-are bundled locally. Project detail pages and the résumé link to the main site.
+My scrolling portfolio built with Flutter Web. Oversized headings, turquoise shapes and red accents carry through four sections covering my introduction, background, skills and contact information.
 
-## Development
+[![Desktop introduction with “Hello. I am Paras” and vertical navigation](screenshots/home.webp)](https://flutter.shenmareparas.tech/)
 
-Use Flutter 3.50.4 stable with Dart 3.14.4. Run these commands from the repository root.
+## Screenshots
+
+| About and project links | Skills, experience and education |
+| --- | --- |
+| ![About section with links to selected projects](screenshots/about.webp) | ![Skills listed above work history and education](screenshots/skills.webp) |
+
+<details>
+<summary>See the mobile layout</summary>
+
+<img src="screenshots/mobile.webp" width="300" alt="Mobile introduction with the headline above the developer bio">
+
+</details>
+
+## Run locally
+
+Use Flutter 3.50.4 stable with Dart 3.14.4 and Chrome.
 
 ```sh
+git clone https://github.com/shenmareparas/Portfolio_Website_Flutter.git
+cd Portfolio_Website_Flutter
 flutter pub get
-flutter analyze
 flutter run -d chrome --wasm
 ```
 
-## Release
+## Update the portfolio
+
+- Edit [content.json](assets/portfolio/content.json) to refresh the local snapshot of my main portfolio. Changes on the main site do not sync automatically.
+- Keep the portrait and project banners in [assets/portfolio](assets/portfolio). Check [details.dart](lib/ui/details.dart) when changing the data structure or links. Project details and the résumé open on the main site.
+- Edit the [four page widgets](lib/ui/pages) to change individual sections and [home.dart](lib/ui/home.dart) to change how they fit together.
+
+## Build for Vercel
+
+[Vercel](vercel.json) serves the committed `build/web` directory. Run these commands after changing the source or bundled assets.
 
 ```sh
+flutter analyze
 flutter build web --release --wasm --no-web-resources-cdn
 git add -f build/web
 ```
 
-Vercel serves the committed build/web directory. Include the regenerated files
-in each release. Flutter selects WebAssembly or the JavaScript fallback at startup.
+Review and commit the regenerated files with the source changes. Flutter selects WebAssembly or the JavaScript fallback at startup.
