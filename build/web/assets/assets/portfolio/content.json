@@ -228,7 +228,7 @@
         "body": "Explore an earlier portfolio with soft shadows and raised cards.",
         "links": {
           "Details": "https://shenmareparas.tech/projects/neumorphic-portfolio",
-          "GitHub": "https://github.com/shenmareparas/Portfolio_Website_Neumorphism",
+          "GitHub": "https://github.com/shenmareparas/Portfolio_Neumorphism",
           "Website": "https://old.shenmareparas.tech"
         },
         "image": "neumorphic-portfolio.webp"
@@ -239,7 +239,7 @@
         "body": "A Flutter portfolio with interactive type and a custom cursor.",
         "links": {
           "Details": "https://shenmareparas.tech/projects/flutter-portfolio",
-          "GitHub": "https://github.com/shenmareparas/Portfolio_Website_Flutter",
+          "GitHub": "https://github.com/shenmareparas/Portfolio_Flutter",
           "Website": "https://flutter.shenmareparas.tech"
         },
         "image": "flutter-portfolio.webp"

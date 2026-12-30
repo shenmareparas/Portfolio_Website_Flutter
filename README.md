@@ -24,8 +24,8 @@ My scrolling portfolio built with Flutter Web. Oversized headings, turquoise sha
 Use Flutter 3.50.4 stable with Dart 3.14.4 and Chrome.
 
 ```sh
-git clone https://github.com/shenmareparas/Portfolio_Website_Flutter.git
-cd Portfolio_Website_Flutter
+git clone https://github.com/shenmareparas/Portfolio_Flutter.git
+cd Portfolio_Flutter
 flutter pub get
 flutter run -d chrome --wasm
 ```
