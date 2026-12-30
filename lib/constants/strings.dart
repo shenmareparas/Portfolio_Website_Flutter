@@ -92,10 +92,10 @@ class Strings {
 
   // links:---------------------------------------------------------------------
   static const String menuInstagramLink =
-      'https://www.instagram.com/paras_shenmare/';
+      'https://www.instagram.com/parasshenmare/';
   static const String menuTwitterLink = "https://x.com/parasshenmare";
   static const String menuLinkedinLink =
-      "https://www.linkedin.com/in/shenmareparas";
+      "https://www.linkedin.com/in/shenmareparas/";
   static const String menuGithubLink = 'https://github.com/shenmareparas';
   static const String menuMailLink = 'mailto:shenmareparas@gmail.com';
   static const String menuGooglePlayLink =

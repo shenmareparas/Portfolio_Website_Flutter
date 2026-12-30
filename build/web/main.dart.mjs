@@ -686,7 +686,7 @@ class CompiledApp {
       tE: x0 => x0.wheelDeltaY,
       tF: x0 => x0.location,
       tG: x0 => x0.click(),
-      tH: x0 => new WeakRef(x0),
+      tH: (a, i) => a.splice(i, 1),
       tI: x0 => x0.value,
       tJ: x0 => x0.loader,
       u: () => [],
@@ -696,7 +696,7 @@ class CompiledApp {
       uE: x0 => x0.wheelDeltaX,
       uF: x0 => x0.pathname,
       uG: (x0,x1) => x0.getElementsByClassName(x1),
-      uH: x0 => x0.deref(),
+      uH: a => a.pop(),
       uI: x0 => x0.done,
       uJ: () => globalThis._flutter,
       v: (a, i) => a.push(i),
@@ -711,7 +711,7 @@ class CompiledApp {
           setValue(wasmArray, wasmArrayOffset + i, jsArray[jsArrayOffset + i]);
         }
       },
-      vH: () => globalThis.WeakRef,
+      vH: x0 => new WeakRef(x0),
       vI: x0 => x0.body,
       w: x0 => new Int8Array(x0),
       wB: (o, start, length) => new Uint32Array(o.buffer, o.byteOffset + start, length),
@@ -728,7 +728,7 @@ class CompiledApp {
           setValue(wasmArray, wasmArrayOffset + i, jsArray[jsArrayOffset + i]);
         }
       },
-      wH: (a, i) => a.splice(i, 1),
+      wH: x0 => x0.deref(),
       wI: x0 => x0.headers,
       x: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
         const getValue = dartInstance.exports.$wasmI8ArrayGet;
@@ -742,7 +742,7 @@ class CompiledApp {
       xE: x0 => x0.clientY,
       xF: o => Object.keys(o),
       xG: (x0,x1) => x0.dispatchEvent(x1),
-      xH: a => a.pop(),
+      xH: () => globalThis.WeakRef,
       xI: x0 => x0.signal,
       y: x0 => new Uint8Array(x0),
       yB: (o, start, length) => new Uint16Array(o.buffer, o.byteOffset + start, length),

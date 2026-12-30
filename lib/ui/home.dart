@@ -94,24 +94,19 @@ class HomePageState extends State<HomePage> {
   }
 
   Widget _buildLargeScreen(BuildContext context) {
-    return const IntrinsicHeight(
-      child: Column(
-        mainAxisSize: MainAxisSize.max,
-        mainAxisAlignment: MainAxisAlignment.start,
-        children: <Widget>[
-          Expanded(
-            child: Column(
-              mainAxisSize: MainAxisSize.max,
-              children: <Widget>[
-                Expanded(flex: 1, child: IntroWidget()),
-                Expanded(flex: 1, child: AboutWidget()),
-                Expanded(flex: 1, child: SkillsWidget()),
-                Expanded(flex: 1, child: HireWidget()),
-              ],
-            ),
-          ),
-        ],
-      ),
+    final section = BoxConstraints(
+      minHeight: MediaQuery.sizeOf(context).height,
+    );
+    return Column(
+      children: [
+        for (final child in const [
+          IntroWidget(),
+          AboutWidget(),
+          SkillsWidget(),
+          HireWidget(),
+        ])
+          ConstrainedBox(constraints: section, child: child),
+      ],
     );
   }
 
