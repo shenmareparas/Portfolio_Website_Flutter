@@ -1,0 +1,664 @@
+{
+  "profile": {
+    "name": "Paras",
+    "fullName": "Paras Shenmare",
+    "title": "Software Developer",
+    "description": "I build accessible, pixel-perfect, and performant mobile applications for iOS and Android. Passionate about Flutter, Kotlin and Swift.",
+    "resumeLink": "/ParasShenmare_Resume.pdf",
+    "email": "shenmareparas@gmail.com",
+    "phone": "+91 8830620995",
+    "bio": [
+      "Hello! I'm Paras, a passionate Software Developer with a strong foundation in building cross-platform and native applications. My journey in software development started with a curiosity for how things work on the little screens we carry everywhere.",
+      "I specialize in creating intuitive, user-friendly mobile experiences using technologies like Flutter, and native iOS/Android frameworks. I believe in writing clean, maintainable code and staying up-to-date with the latest industry trends."
+    ]
+  },
+  "sections": {
+    "About": [
+      {
+        "title": "About me",
+        "sub": "Software Developer",
+        "body": "Hello! I'm Paras, a passionate Software Developer with a strong foundation in building cross-platform and native applications. My journey in software development started with a curiosity for how things work on the little screens we carry everywhere.\n\nI specialize in creating intuitive, user-friendly mobile experiences using technologies like Flutter, and native iOS/Android frameworks. I believe in writing clean, maintainable code and staying up-to-date with the latest industry trends.",
+        "links": {
+          "Résumé": "https://shenmareparas.tech/ParasShenmare_Resume.pdf",
+          "Blog": "https://shenmareparas.tech/blog",
+          "Main portfolio": "https://shenmareparas.tech"
+        },
+        "image": ""
+      },
+      {
+        "title": "Cross-Platform Mobile Development",
+        "sub": "",
+        "body": "I build high-performance, feature-rich mobile applications using Flutter and Dart. From complex state management to integrating native device features, I ensure seamless experiences on both Android and iOS platforms. My work includes AI-powered real-time utility apps used by thousands.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Native Android Development",
+        "sub": "",
+        "body": "Experienced in crafting modern native Android apps using Kotlin and Jetpack Compose. I focus on following the latest Material Design guidelines, optimizing performance, and leveraging advanced Android APIs to build robust and scalable mobile solutions.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Full Stack Web Development",
+        "sub": "",
+        "body": "I develop responsive and dynamic web applications using the Next.js ecosystem, React, and TypeScript. I integrate secure backends like Firebase and Supabase, ensuring type safety, SEO optimization, and fast load times for a superior user experience.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "UI/UX & Interactive Design",
+        "sub": "",
+        "body": "I combine technical skills with a keen eye for design to create visually stunning interfaces. Using tools like Figma for prototyping and libraries like Framer Motion for animations, I bring static designs to life with fluid interactions and intuitive layouts.",
+        "links": {},
+        "image": ""
+      }
+    ],
+    "Projects": [
+      {
+        "title": "Pathwise",
+        "sub": "Flutter · Android · Dart · Puzzles · Google Play Games · Offline",
+        "body": "Draw one path through every tile and checkpoint in order.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/pathwise",
+          "GitHub": "https://github.com/Tabletop-Games/Pathwise"
+        },
+        "image": "pathwise.webp"
+      },
+      {
+        "title": "Review Desk for Google Play",
+        "sub": "Next.js · Gemini AI · TypeScript · CSV · Google Play API · Cloud Storage",
+        "body": "Track app ratings and draft review replies with Gemini.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/play-store-ai-review",
+          "GitHub": "https://github.com/shenmareparas/review-desk-for-google-play",
+          "Website": "https://play-store-ai-review.vercel.app/"
+        },
+        "image": "play-store-ai-review.webp"
+      },
+      {
+        "title": "CodeLens AI",
+        "sub": "React · Gemini AI · Azure · .NET · ASP.NET Core · TypeScript · GitHub",
+        "body": "Map GitHub repos and ask AI how the code fits together.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/codelens-ai",
+          "GitHub": "https://github.com/shenmareparas/CodeLens-AI"
+        },
+        "image": "codelens-ai.webp"
+      },
+      {
+        "title": "AI Legal Advisor",
+        "sub": "React · Spring Boot · Vertex AI · Java · TypeScript · Bun",
+        "body": "Explore rental and contract questions with linked sources.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/ai-legal-advisor",
+          "GitHub": "https://github.com/shenmareparas/ai-legal-advisor"
+        },
+        "image": "ai-legal-advisor.webp"
+      },
+      {
+        "title": "Chess Offline: Play 2 Player",
+        "sub": "Flutter · Stockfish · Flame · Dart · Android · iOS · Offline",
+        "body": "Play offline against Stockfish or pass the phone to a friend.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/chess",
+          "GitHub": "https://github.com/shenmareparas/Chess",
+          "Google Play": "https://play.google.com/store/apps/details?id=com.shenmareparas.chess"
+        },
+        "image": "chess.webp"
+      },
+      {
+        "title": "Live Wallpaper Engine for macOS",
+        "sub": "Swift · AppKit · SwiftUI · macOS · AVFoundation · VideoToolbox · yt-dlp · FFmpeg",
+        "body": "Set live wallpapers on your Mac desktop and lock screen.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/live-wallpaper-engine-for-macos",
+          "GitHub": "https://github.com/shenmareparas/live-wallpaper"
+        },
+        "image": "live-wallpaper-engine-for-macos.webp"
+      },
+      {
+        "title": "QuickShare for macOS",
+        "sub": "Swift · macOS · Android · Wi-Fi · NearDrop · Quick Share",
+        "body": "Send files and links between Mac and Android over Wi-Fi.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/quickshare-mac",
+          "GitHub": "https://github.com/shenmareparas/QuickShare-Mac"
+        },
+        "image": "quickshare-mac.webp"
+      },
+      {
+        "title": "InSync",
+        "sub": "SwiftUI · WinUI 3 · Python · JSON · macOS · Windows · Syncplay",
+        "body": "Sync video playback with friends on macOS and Windows.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/insync",
+          "GitHub": "https://github.com/shenmareparas/insync"
+        },
+        "image": "insync.webp"
+      },
+      {
+        "title": "OrbsHacker",
+        "sub": "JavaScript · Discord · Windows · macOS",
+        "body": "Track Discord Quest progress and claim rewards in one place.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/orbshacker",
+          "GitHub": "https://github.com/shenmareparas/orbshacker"
+        },
+        "image": "orbshacker.webp"
+      },
+      {
+        "title": "VIT Bhopal Mess",
+        "sub": "Flutter · Firebase · JavaScript · Dart · Android · iOS · Web",
+        "body": "Search live dining hall menus at VIT Bhopal from any device.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/vitb-mess",
+          "GitHub": "https://github.com/shenmareparas/VIT_Bhopal_Mess",
+          "Website": "https://vitbmess.shenmareparas.tech"
+        },
+        "image": "vitb-mess.webp"
+      },
+      {
+        "title": "YoDoc",
+        "sub": "Flutter · Android · iOS · Dart · First Aid",
+        "body": "Check symptoms and find first aid tips on your phone.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/yodoc",
+          "GitHub": "https://github.com/shenmareparas/yodoc",
+          "Google Play": "https://play.google.com/store/apps/details?id=com.shenmareparas.yodoc"
+        },
+        "image": "yodoc.webp"
+      },
+      {
+        "title": "CropShop",
+        "sub": "Flutter · Firebase · Dart · E-commerce · Android · iOS",
+        "body": "Buy fresh produce directly from farmers through the app.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/cropshop",
+          "githubAdmin": "https://github.com/shenmareparas/CropShop-Admin",
+          "GitHub": "https://github.com/shenmareparas/CropShop"
+        },
+        "image": "cropshop.webp"
+      },
+      {
+        "title": "S.Rocks.Music",
+        "sub": "Flutter · Firebase · Provider · Dart · UI Implementation",
+        "body": "A Flutter catalog of music services based on a mobile design.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/s-rocks-music",
+          "GitHub": "https://github.com/shenmareparas/S.Rocks.Music",
+          "video": "https://github.com/user-attachments/assets/9f6b0939-a049-4993-b8bb-13cff8b553ea"
+        },
+        "image": "s-rocks-music.webp"
+      },
+      {
+        "title": "Apple Vision Pro UI",
+        "sub": "Flutter · Dart · Android · iOS · UI Implementation · Storefront",
+        "body": "Browse an Apple Vision Pro storefront recreated in Flutter.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/apple-vision-pro-ui",
+          "GitHub": "https://github.com/shenmareparas/Apple_Vision_Pro_UI"
+        },
+        "image": "apple-vision-pro-ui.webp"
+      },
+      {
+        "title": "Music Player",
+        "sub": "Kotlin · Jetpack Compose · Android · REST API",
+        "body": "Stream music on Android with a layout that adapts to your screen.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/music-player",
+          "GitHub": "https://github.com/shenmareparas/music_player"
+        },
+        "image": "music-player.webp"
+      },
+      {
+        "title": "Next.js Portfolio",
+        "sub": "Next.js · TypeScript · React · Three.js · Tailwind CSS · Framer Motion",
+        "body": "Explore my projects, engineering blog and GitHub activity.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/nextjs-portfolio",
+          "GitHub": "https://github.com/shenmareparas/Portfolio_NextJS",
+          "Website": "https://shenmareparas.tech/"
+        },
+        "image": "nextjs-portfolio.webp"
+      },
+      {
+        "title": "Neumorphic Portfolio",
+        "sub": "JavaScript · Bootstrap · CSS · HTML · Neumorphism",
+        "body": "Explore an earlier portfolio with soft shadows and raised cards.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/neumorphic-portfolio",
+          "GitHub": "https://github.com/shenmareparas/Portfolio_Website_Neumorphism",
+          "Website": "https://old.shenmareparas.tech"
+        },
+        "image": "neumorphic-portfolio.webp"
+      },
+      {
+        "title": "Flutter Portfolio Website",
+        "sub": "Flutter Web · Dart · Responsive Design",
+        "body": "A Flutter portfolio with interactive type and a custom cursor.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/flutter-portfolio",
+          "GitHub": "https://github.com/shenmareparas/Portfolio_Website_Flutter",
+          "Website": "https://flutter.shenmareparas.tech"
+        },
+        "image": "flutter-portfolio.webp"
+      },
+      {
+        "title": "Flutter Job App Login UI",
+        "sub": "Flutter · Dart · Prototype · Forms · Material Design · UI Implementation",
+        "body": "A job search prototype with welcome and sign-in screens.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/job-app-login",
+          "GitHub": "https://github.com/shenmareparas/Flutter-Job-App-Login-UI",
+          "video": "https://github.com/shenmareparas/Flutter-Job-App-Login-UI/assets/112749923/cccc8982-e6cc-46b2-8c3b-24c24c30e030"
+        },
+        "image": "job-app-login.webp"
+      },
+      {
+        "title": "Calculator",
+        "sub": "Flutter · Dart · Android · Dynamic Color · SharedPreferences",
+        "body": "Review past calculations and customize your Android calculator.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/calculator",
+          "GitHub": "https://github.com/shenmareparas/Calculator"
+        },
+        "image": "calculator.webp"
+      },
+      {
+        "title": "E-Shop",
+        "sub": "Flutter · Firebase · Android · Dart · Remote Config · Firebase Auth · DummyJSON",
+        "body": "Shop as a guest with discounts set through Firebase.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/eshop",
+          "GitHub": "https://github.com/shenmareparas/eshop",
+          "video": "https://youtu.be/qthu4VJdIV0"
+        },
+        "image": "eshop.webp"
+      },
+      {
+        "title": "Ask for a Date",
+        "sub": "React · React Router · JavaScript · CSS · WhatsApp",
+        "body": "Send a playful invite with a No button that dodges the cursor.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/ask-for-date",
+          "GitHub": "https://github.com/shenmareparas/AskForDate",
+          "Website": "https://ilike.vercel.app/"
+        },
+        "image": "ask-for-date.webp"
+      },
+      {
+        "title": "Stopwatch",
+        "sub": "Flutter · Dart · Neumorphism · Android · iOS",
+        "body": "A Flutter timer and analog clock with light and dark themes.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/stopwatch",
+          "GitHub": "https://github.com/shenmareparas/Stopwatch"
+        },
+        "image": "stopwatch.webp"
+      },
+      {
+        "title": "Expense Tracker",
+        "sub": "Flutter · Supabase · FL Chart · Dart · Provider · Material 3 · Android · iOS",
+        "body": "Split bills with friends and chart your spending over time.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/expense-tracker",
+          "GitHub": "https://github.com/shenmareparas/expense_tracker"
+        },
+        "image": "expense-tracker.webp"
+      },
+      {
+        "title": "NEXU5 Discord Music Bot",
+        "sub": "discord.js · Node.js · TypeScript · Bun · yt-dlp · FFmpeg · @discordjs/voice",
+        "body": "Play music in Discord voice chats and manage the queue.",
+        "links": {
+          "Details": "https://shenmareparas.tech/projects/nexu5-discord-music-bot",
+          "GitHub": "https://github.com/shenmareparas/nexu5-music-bot"
+        },
+        "image": "nexu5-discord-music-bot.webp"
+      }
+    ],
+    "Experience": [
+      {
+        "title": "IBSS Group of Institutions",
+        "sub": "Software Developer Team Lead  /  Jan 2026 – Feb 2026",
+        "body": "Architected and developed a cross-platform mobile application for campus mess operations, integrating student, guard, and college administration management modules.\n\nEngineered a dynamic QR code verification system that auto-refreshes every 15 seconds, instantly displaying student identity details upon guard scanning to eliminate proxy entries and fraud.\n\nImplemented automated real-time entry logging and attendance tracking, eliminating unauthorized access and streamlining dining operations across the institution.\n\nFlutter · Dart · Firebase · Provider · Git · Android · iOS",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "ShoppCard",
+        "sub": "Mobile Application Developer Project Team Lead  /  Aug 2025 – Nov 2025",
+        "body": "Led a team of 5 developers to successfully build and deliver a Flutter-based Office Management mobile application on time with 100% deadline adherence.\n\nDesigned and implemented clean architecture patterns, improving code maintainability and boosting overall development efficiency by 35%.\n\nReduced release cycles by 30% and post-release bugs by 40% through rigorous testing, code reviews, and CI/CD integration.\n\nEnhanced app performance and stability, resulting in a 25% increase in user satisfaction scores.\n\nFlutter · Dart · Firebase · Provider · Git · Android · iOS",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Ethnus",
+        "sub": "MERN Full Stack Intern  /  Aug 2023 – Nov 2023",
+        "body": "Rapidly adapted to dynamic project requirements by integrating modern tools and frameworks, achieving a 30% increase in system efficiency and reducing development time by 25%.\n\nRevamped legacy web applications, resolved critical performance bottlenecks, and improved user experience — driving a 20% surge in user traffic.\n\nLed and coordinated a multidisciplinary team, streamlining workflows and boosting project completion rates by 40% while cutting delivery timelines by 30%.\n\nMongoDB · Express.js · React · Node.js · JavaScript · REST APIs · Git",
+        "links": {},
+        "image": ""
+      }
+    ],
+    "Skills": [
+      {
+        "title": "Languages",
+        "sub": "",
+        "body": "JavaScript · TypeScript · Python · Java · C++ · Dart · Kotlin · Swift · SQL · HTML · CSS",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Mobile",
+        "sub": "",
+        "body": "React Native · Flutter · Jetpack Compose · SwiftUI",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Web",
+        "sub": "",
+        "body": "React · Next.js · Tailwind CSS · Framer Motion",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Backend",
+        "sub": "",
+        "body": "Node.js · Bun · REST APIs · Firebase · Supabase · SQL · AWS Cloud · Azure",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Tools",
+        "sub": "",
+        "body": "Git · Linux · VS Code · Cursor · XCode · Android Studio · Antigravity · Figma",
+        "links": {},
+        "image": ""
+      }
+    ],
+    "Education": [
+      {
+        "title": "Vellore Institute of Technology (VIT)",
+        "sub": "Sep 2021 – Sep 2025",
+        "body": "B.Tech in Computer Science Engineering\nData Structures & Algorithms, Operating Systems, Database Management, Mobile Application Development, Cloud Computing, Full-Stack Web Development.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Jagdamba Junior Science College",
+        "sub": "Mar 2019 – Mar 2021",
+        "body": "Higher Secondary Certificate (HSC) – Science Stream\nSecured 93% in Maharashtra State Board examinations.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Susanskar Vidya Mandir English Medium School",
+        "sub": "Mar 2018 – Mar 2019",
+        "body": "Secondary School Certificate (SSC)\nSecured 92 in Maths and Science.",
+        "links": {},
+        "image": ""
+      }
+    ],
+    "Certifications": [
+      {
+        "title": "AWS Certified Cloud Practitioner",
+        "sub": "Amazon Web Services · 2024",
+        "body": "",
+        "links": {
+          "Credential": "https://cp.certmetrics.com/amazon/en/public/verify/credential/9d0eb6bc87a24c0fa725d03e4d887cb9"
+        },
+        "image": ""
+      },
+      {
+        "title": "Claude Academy: Claude Code 101",
+        "sub": "Anthropic · 2026",
+        "body": "",
+        "links": {
+          "Credential": "https://academy.claude.com/verify/1a3f4097ebe7cda6919726abba29c79f"
+        },
+        "image": ""
+      },
+      {
+        "title": "Claude Academy: Claude 101",
+        "sub": "Anthropic · 2026",
+        "body": "",
+        "links": {
+          "Credential": "https://academy.claude.com/verify/da9769ecce2f32b001675b974a1c2210"
+        },
+        "image": ""
+      },
+      {
+        "title": "Google Play Store Listing Certificate",
+        "sub": "Google Play Academy · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://drive.google.com/file/d/1-t_0G9Ltqh1oo40H8x3kjbUYOWf6G4z6/view"
+        },
+        "image": ""
+      },
+      {
+        "title": "NPTEL – Cloud Computing",
+        "sub": "IIT Madras · 2024",
+        "body": "",
+        "links": {
+          "Credential": "https://drive.google.com/file/d/1-DJ9M9wGSBZqCU_tlHpW02qn175Bk-0V/view"
+        },
+        "image": ""
+      },
+      {
+        "title": "Google UX Design Professional Certificate",
+        "sub": "Google · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://www.coursera.org/account/accomplishments/verify/F79N6T7PQ233"
+        },
+        "image": ""
+      },
+      {
+        "title": "Introduction to Cybersecurity",
+        "sub": "Cisco · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://www.credly.com/badges/1199285a-ceaf-40fc-8aed-b641f47d2f91/linked_in_profile"
+        },
+        "image": ""
+      },
+      {
+        "title": "Computer Vision",
+        "sub": "Vityarthi · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://drive.google.com/file/d/1-MYjRHthV-dUMmUKFa5W6m_pVra4pQl4/view?usp=sharing"
+        },
+        "image": ""
+      },
+      {
+        "title": "Intro to SQL",
+        "sub": "Kaggle · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://drive.google.com/file/d/1zwoHWXgDWgX5jKoPPQvHxVPBrnBHPjx8/view?usp=sharing"
+        },
+        "image": ""
+      },
+      {
+        "title": "Industrial IoT Markets and Security",
+        "sub": "University of Colorado Boulder · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://www.coursera.org/account/accomplishments/verify/5WEKQANDY7FU"
+        },
+        "image": ""
+      },
+      {
+        "title": "Foundations of Digital Marketing and E-commerce",
+        "sub": "Google · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://coursera.org/share/2339d562468e8586e461379ddc8dada3"
+        },
+        "image": ""
+      },
+      {
+        "title": "LinkedIn Marketing Solutions Fundamentals",
+        "sub": "LinkedIn · 2023",
+        "body": "",
+        "links": {
+          "Credential": "https://verify.skilljar.com/c/ytozokb5dui2"
+        },
+        "image": ""
+      },
+      {
+        "title": "Advance MS Office",
+        "sub": "Scrollwell · 2021",
+        "body": "",
+        "links": {
+          "Credential": "https://drive.google.com/file/d/1VuQQXV6wsf3_CHsccgW94Ryo67LMhjlm/view?usp=sharing"
+        },
+        "image": ""
+      }
+    ],
+    "Achievements": [
+      {
+        "title": "Smart India Hackathon 2023 – Internal Finalist",
+        "sub": "",
+        "body": "",
+        "links": {
+          "View": "https://drive.google.com/file/d/1BFqdDWUFc60sidHUXJziQIqyXj3wIIH8/view?usp=sharing"
+        },
+        "image": ""
+      },
+      {
+        "title": "GirlScript Summer of Code – Top Contributor",
+        "sub": "",
+        "body": "",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Hacktoberfest Contributor (2023 & 2024)",
+        "sub": "",
+        "body": "",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "BugOff: The Ultimate App/Website Development Challenge – Android Club VIT Bhopal",
+        "sub": "",
+        "body": "",
+        "links": {
+          "View": "https://certificate.givemycertificate.com/c/880b60a6-0129-48ff-bdf7-7834471eddfe"
+        },
+        "image": ""
+      },
+      {
+        "title": "Andro Series 2.0 – Android Club VIT Bhopal",
+        "sub": "",
+        "body": "",
+        "links": {
+          "View": "https://certificate.givemycertificate.com/c/37e0d22a-3fb3-450f-843d-f3bae0d7b224"
+        },
+        "image": ""
+      },
+      {
+        "title": "Bridg-Athon – Material Advantage Chapter VIT Bhopal",
+        "sub": "",
+        "body": "",
+        "links": {
+          "View": "https://drive.google.com/file/d/1OhNRHlX9PqYQhW42ahshiRgsxNA0qwVI/view?usp=sharing"
+        },
+        "image": ""
+      }
+    ],
+    "Reviews": [
+      {
+        "title": "Diwanshu Randive",
+        "sub": "VIT Bhopal Mess · Google Play Store",
+        "body": "It really helps me, great uses of colours and easily understandable, it reduces my efforts of searching mess timetable everytime, really loving it, I use this app daily now 🤩.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Mohit Sharma",
+        "sub": "VIT Bhopal Mess · Google Play Store",
+        "body": "It really helps to decide when it's the time to skip a meal and avoid suprises, Thanks 🫶.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Om Gawande",
+        "sub": "VIT Bhopal Mess · Google Play Store",
+        "body": "Nice app, ease my evary day hustle to check mess menu every time.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Han 1970",
+        "sub": "Chess · Google Play Store",
+        "body": "User-friendly settings, great no fuss game just you & the computer. Just like the good old days",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Siddhesh Gadewar",
+        "sub": "Chess · Google Play Store",
+        "body": "Wonderful app, loved the functions of customization themes, also includes various practising modes, this game is crafted with brilliance, it is an elegant masterpiece.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Sarwagya Agarwal",
+        "sub": "VIT Bhopal Mess · Google Play Store",
+        "body": "The UI is quite good and easy to use.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Trish Young",
+        "sub": "Chess · Google Play Store",
+        "body": "Really fun I like to play against my fiance we get very competitive.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Rhyan Cadornigara",
+        "sub": "Chess · Google Play Store",
+        "body": "It's a good chess app, the AI sacrifice pieces just to defeat you is not in my bingo card LOL.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Ezio 1544",
+        "sub": "Chess · Google Play Store",
+        "body": "A wonderful chess app. Playing against a second player or against the AI is possible. The design is functional. I find it very positive that this app dosen't collect any data. Five Stars ⭐️ for that alone. The app was also very easy to use, unlike some 3D competitors.",
+        "links": {},
+        "image": ""
+      },
+      {
+        "title": "Dr. Sanjay Shenmare",
+        "sub": "YoDoc · Google Play Store",
+        "body": "Very helpful app, easy to use and provides great information.",
+        "links": {},
+        "image": ""
+      }
+    ],
+    "Contact": [
+      {
+        "title": "Let's build something together.",
+        "sub": "Open to opportunities",
+        "body": "Usually within 24 hours",
+        "links": {
+          "shenmareparas@gmail.com": "mailto:shenmareparas@gmail.com",
+          "+91 8830620995": "tel:+918830620995",
+          "LinkedIn": "https://www.linkedin.com/in/shenmareparas",
+          "Play Store": "https://play.google.com/store/apps/dev?id=5625933656259473047",
+          "X (Twitter)": "https://x.com/parasshenmare",
+          "GitHub": "https://github.com/shenmareparas"
+        },
+        "image": ""
+      }
+    ]
+  }
+}

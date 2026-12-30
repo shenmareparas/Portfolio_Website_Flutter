@@ -1,32 +1,27 @@
-<h1 align="center">Portfolio Website</h1>
+# Paras Shenmare · Flutter portfolio
 
-A responsive Flutter web portfolio with an introduction, background, skills and contact sections, plus a custom cursor and hover effects.
+[Live site](https://flutter.shenmareparas.tech) · [Main portfolio](https://shenmareparas.tech)
 
-## Preview
+The responsive portfolio reads a snapshot of the main portfolio from
+[content.json](assets/portfolio/content.json). Project banners and the portrait
+are bundled locally. Project detail pages and the résumé link to the main site.
 
-| Introduction | About |
-| --- | --- |
-| [![Intro](screenshots/portfolio_intro.png)](screenshots/portfolio_intro.png) | [![About](screenshots/portfolio_about.png)](screenshots/portfolio_about.png) |
-| **Skills** | **Contact** |
-| [![Skills](screenshots/portfolio_skills.png)](screenshots/portfolio_skills.png) | [![Contact](screenshots/portfolio_hire.png)](screenshots/portfolio_hire.png) |
+## Development
 
-## Run locally
-
-Use Flutter with Dart 3.0.1 or later in the 3.x series and Chrome.
+Use Flutter 3.50.4 stable with Dart 3.14.4. Run these commands from the repository root.
 
 ```sh
-git clone https://github.com/shenmareparas/Portfolio_Website_Flutter.git
-cd Portfolio_Website_Flutter
 flutter pub get
-flutter run -d chrome
+flutter analyze
+flutter run -d chrome --wasm
 ```
 
-## Customize the site
+## Release
 
-- Start with [the text constants](lib/constants/strings.dart) and [asset paths](lib/constants/assets.dart). Review the [contact section](lib/ui/pages/hire.dart) before publishing.
-- Change typography in [text styles](lib/constants/text_styles.dart) and section order in [the home page](lib/ui/home.dart).
-- Resize the browser to check [responsive layouts](lib/widgets/responsive_widget.dart). On desktop, test the [custom cursor](lib/utils/hover/custom_cursor_widget.dart) over links.
+```sh
+flutter build web --release --wasm --no-web-resources-cdn
+git add -f build/web
+```
 
-Run `flutter build web` to generate a release in `build/web/`. Publish that directory to a static host.
-
-[Contact Paras Shenmare](mailto:shenmareparas@gmail.com)
+Vercel serves the committed build/web directory. Include the regenerated files
+in each release. Flutter selects WebAssembly or the JavaScript fallback at startup.
