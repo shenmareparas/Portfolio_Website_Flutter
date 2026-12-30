@@ -36,7 +36,7 @@ class AboutWidgetState extends State<AboutWidget> {
     return Stack(
       children: <Widget>[
         Positioned(
-          right: MediaQuery.of(context).size.width * 0.16,
+          right: MediaQuery.of(context).size.width * 0.058,
           top: MediaQuery.of(context).size.width * 0.10,
           child: const CircleWidget(
             width: 60,
@@ -252,7 +252,7 @@ class AboutWidgetState extends State<AboutWidget> {
           style: TextStyles.body.copyWith(fontSize: fontSize),
         ),
         const SizedBox(height: 16),
-        const DetailsLinks(),
+        const ResumeLink(),
       ],
     );
   }

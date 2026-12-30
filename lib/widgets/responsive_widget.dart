@@ -23,12 +23,12 @@ class ResponsiveWidget extends StatelessWidget {
   });
 
   static bool isSmallScreen(BuildContext context) {
-    return MediaQuery.of(context).size.width < 428;
+    return MediaQuery.of(context).size.width <= 767;
   }
 
   static bool isMediumScreen(BuildContext context) {
-    return MediaQuery.of(context).size.width > 428 &&
-        MediaQuery.of(context).size.width < 1125;
+    return MediaQuery.of(context).size.width > 767 &&
+        MediaQuery.of(context).size.width <= 1125;
   }
 
   static bool isLargeScreen(BuildContext context) {
@@ -42,7 +42,7 @@ class ResponsiveWidget extends StatelessWidget {
         if (constraints.maxWidth > 1125) {
           onLargeScreen();
           return largeScreen;
-        } else if (constraints.maxWidth < 1125 && constraints.maxWidth > 767) {
+        } else if (constraints.maxWidth <= 1125 && constraints.maxWidth > 767) {
           onMediumScreen();
           return mediumScreen;
         } else {

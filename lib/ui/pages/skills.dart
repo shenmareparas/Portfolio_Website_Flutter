@@ -1,3 +1,4 @@
+import 'package:portfolio/ui/details.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/constants/strings.dart';
 import 'package:portfolio/constants/text_styles.dart';
@@ -47,7 +48,7 @@ class SkillsWidgetState extends State<SkillsWidget> {
           ),
         ),
         Positioned(
-          left: MediaQuery.of(context).size.width * 0.16,
+          left: MediaQuery.of(context).size.width * 0.11,
           top: MediaQuery.of(context).size.width * 0.03,
           child: const CircleWidget(
             width: 40,
@@ -277,7 +278,7 @@ class SkillsWidgetState extends State<SkillsWidget> {
   }
 
   Widget _buildSkillsList(BuildContext context, {double? headingFontSize}) {
-    final List<Widget> widgets = Strings.skillsList
+    final List<Widget> widgets = portfolioSkills
         .map(
           (skill) => Padding(
             padding: const EdgeInsets.only(right: 8, bottom: 8),
@@ -325,8 +326,6 @@ class SkillsWidgetState extends State<SkillsWidget> {
       children: <Widget>[
         _buildEducationContainerHeading(fontSize: headingFontSize),
         const SizedBox(height: 8.0),
-        _buildEducationSummary(),
-        const SizedBox(height: 8.0),
         _buildEducationTimeline(headingFontSize: headingFontSize),
       ],
     );
@@ -334,16 +333,8 @@ class SkillsWidgetState extends State<SkillsWidget> {
 
   Widget _buildEducationContainerHeading({double? fontSize}) {
     return Text(
-      Strings.experience,
+      'Education',
       style: TextStyles.body.copyWith(fontSize: fontSize, color: Colors.white),
-    );
-  }
-
-  Widget _buildEducationSummary() {
-    return Text(
-      Strings.experiencesubline,
-      textAlign: TextAlign.justify,
-      style: TextStyles.body,
     );
   }
 

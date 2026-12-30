@@ -10,12 +10,108 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icons/Icon-192.png">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-  <style>body{margin:0;background:#1a1a1a;color:white;font:18px system-ui}main{display:grid;place-content:center;height:100vh}a{color:#66e7ef}</style>
+  <style>
+    body {
+      background-color: #1a1a1a;
+      height: 100vh;
+      width: 100vw;
+      margin: 0px;
+    }
+
+    #loader-content img {
+      width: 178px;
+      height: 178px;
+      position: absolute;
+      pointer-events: none; border-radius: 50%; object-fit: cover;
+    }
+
+    .main-content {
+      height: 100%;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity .4s ease-out;
+    }
+
+    .loader {
+      position: relative;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: linear-gradient(#00bcd5, #ff5353, #00bcd5, #ff5353);
+      animation: animate 1.2s linear infinite;
+    }
+
+    @keyframes animate {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .loader span {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 60%;
+      background: linear-gradient(#00bcd5, #ff5353, #00bcd5, #ff5353);
+    }
+
+    .loader span:nth-child(1) {
+      filter: blur(5px);
+    }
+
+    .loader span:nth-child(2) {
+      filter: blur(10px);
+    }
+
+    .loader span:nth-child(3) {
+      filter: blur(25px);
+    }
+
+    .loader span:nth-child(4) {
+      filter: blur(50px);
+    }
+
+    .loader:after {
+      content: "";
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      background: #1a1a1a;
+      border-radius: 50%;
+    }
+    #loader-content {position:fixed; inset:0; z-index:9999; background:#1a1a1a; pointer-events:none}
+    @media (prefers-reduced-motion: reduce) {
+      .loader {animation:none}
+      #loader-content {transition:none}
+    }
+  </style>
   <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
-  <main><strong>Paras Shenmare</strong><p>Software Developer</p><a href="https://shenmareparas.tech">View main portfolio</a></main>
-  <script>window.addEventListener('flutter-first-frame',()=>document.querySelector('main')?.remove())</script>
+  <div class="main-content" id="loader-content">
+    <div class="loader">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <img src="profile_photo.jpg" alt="Loading Paras Shenmare’s portfolio">
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', () => {
+      const splash = document.getElementById('loader-content');
+      splash.style.opacity = '0';
+      setTimeout(() => splash.remove(), 410);
+    }, {once:true});
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body></html>

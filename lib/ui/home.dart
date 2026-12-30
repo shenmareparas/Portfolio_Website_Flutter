@@ -1,3 +1,4 @@
+import 'package:portfolio/ui/details.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/constants/strings.dart';
 import 'package:portfolio/constants/text_styles.dart';
@@ -93,63 +94,59 @@ class HomePageState extends State<HomePage> {
     );
   }
 
-  Widget _buildLargeScreen(BuildContext context) {
-    final section = BoxConstraints(
-      minHeight: MediaQuery.sizeOf(context).height,
+  List<Widget> _sections(BuildContext context) {
+    final tall = BoxConstraints(
+      minHeight: ResponsiveWidget.isLargeScreen(context)
+          ? MediaQuery.sizeOf(context).height
+          : 0,
     );
-    return Column(
-      children: [
-        for (final child in const [
-          IntroWidget(),
-          AboutWidget(),
-          SkillsWidget(),
-          HireWidget(),
-        ])
-          ConstrainedBox(constraints: section, child: child),
-      ],
-    );
-  }
-
-  Widget _buildMediumScreen(BuildContext context) {
-    return const Padding(
-      padding: EdgeInsets.only(bottom: 50.0),
-      child: IntrinsicHeight(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          mainAxisAlignment: MainAxisAlignment.start,
-          children: <Widget>[
-            IntroWidget(),
-            AboutWidget(),
-            SkillsWidget(),
-            HireWidget(),
-          ],
-        ),
+    return [
+      ConstrainedBox(
+        constraints: tall,
+        child: const IntrinsicHeight(child: IntroWidget()),
       ),
-    );
-  }
-
-  Widget _buildSmallScreen(BuildContext context) {
-    return IntrinsicHeight(
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        mainAxisAlignment: MainAxisAlignment.start,
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: <Widget>[
-          const IntroWidget(),
-          const AboutWidget(),
-          const SkillsWidget(),
-          const HireWidget(),
-          _buildSocialButtons(
-            axis: Axis.horizontal,
-            quarterTurns: 4,
-            alignment: Alignment.center,
-          ),
-        ],
+      ConstrainedBox(
+        constraints: tall,
+        child: const IntrinsicHeight(child: AboutWidget()),
       ),
-    );
+      const ProjectGallery(),
+      const ProfileSection('Experience', 'Expe_\nrience', false),
+      ConstrainedBox(
+        constraints: tall,
+        child: const IntrinsicHeight(child: SkillsWidget()),
+      ),
+      const ProfileSection('About', 'Exper_\ntise', false),
+      const ProfileSection('Certifications', 'Certifi_\ncations', true),
+      const ProfileSection('Achievements', 'Achieve_\nments', false),
+      const ProfileSection('Reviews', 'Rev_\niews', true),
+      ConstrainedBox(
+        constraints: tall,
+        child: const IntrinsicHeight(child: HireWidget()),
+      ),
+      const ContactLinks(),
+    ];
   }
 
-  // general widgets:-----------------------------------------------------------
+  Widget _buildLargeScreen(BuildContext context) =>
+      Column(children: _sections(context));
+
+  Widget _buildMediumScreen(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 50),
+    child: Column(children: _sections(context)),
+  );
+
+  Widget _buildSmallScreen(BuildContext context) => Column(
+    children: [
+      ..._sections(context),
+      _buildSocialButtons(
+        axis: Axis.horizontal,
+        quarterTurns: 4,
+        alignment: Alignment.center,
+      ),
+      const SizedBox(height: 48),
+    ],
+  );
+
   Widget _buildSocialButtons({
     int quarterTurns = 3,
     Axis axis = Axis.vertical,

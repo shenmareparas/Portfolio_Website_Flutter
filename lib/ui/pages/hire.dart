@@ -43,7 +43,7 @@ class HireWidgetState extends State<HireWidget> {
             ? _buildHire()
             : const SizedBox.shrink(),
         Positioned(
-          right: MediaQuery.of(context).size.width * 0.16,
+          right: MediaQuery.of(context).size.width * 0.09,
           top: MediaQuery.of(context).size.width * 0.10,
           child: const CircleWidget(
             width: 60,

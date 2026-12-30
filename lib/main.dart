@@ -1,8 +1,11 @@
+import 'package:portfolio/ui/details.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:portfolio/ui/home.dart';
 import 'package:portfolio/utils/screen/screen_utils.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await loadPortfolio();
   runApp(const MyApp());
 }
 
